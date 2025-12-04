@@ -1,0 +1,21 @@
+{
+    "name": "Order Service",
+    "dockerComposeFile": "../../docker-compose.yml", // 親のComposeを参照
+    "service": "order-service", // 自分が入りたいサービス名
+    "workspaceFolder": "/app", // コンテナ内の作業場所
+    "features": {
+        "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {}
+    },
+    // VS Code拡張機能
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python"
+            ]
+        }
+    }
+    // 重要: コンテナが終了しないようにコマンドを上書きする場合
+    // (今回はCompose側のcommand: uvicorn... が動くのでそのままでもOKですが、
+    //  手動で起動したい場合はここをコメントアウト解除して "sleep infinity" などにします)
+    // "overrideCommand": true
+}
