@@ -51,6 +51,7 @@ cd DevContainersLearning
 ```
 
 2. Dev Container で開く (推奨)
+
    本プロジェクトは、サービスごとに個別のウィンドウで開発することを推奨しています。
 
 VS Code で order_service フォルダを開く。
@@ -68,6 +69,7 @@ VS Code で order_service フォルダを開く。
 Dev Container のターミナル（Order サービス側）から、サービス名を使って通信テストが可能です。
 
 1. 疎通確認 (Internal Network)
+
    Order コンテナから Payment コンテナへ、DNS 名 (payment-service) でアクセスします。
 
 ```bash
